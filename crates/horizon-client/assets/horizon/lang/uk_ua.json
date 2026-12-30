@@ -1504,5 +1504,7 @@
   "Benchmark controls": "Керування тестуванням",
   "Crashed (skipped)": "Аварійне завершення (пропущено)",
   "Timed out (skipped)": "Перевищено час очікування (пропущено)",
-  "Interrupted (skipped)": "Перервано (пропущено)"
+  "Interrupted (skipped)": "Перервано (пропущено)",
+  "Low Latency": "Низька затримка",
+  "Less input lag, but slightly less even frames when the GPU is busy.": "Менша затримка введення, але трохи менш рівномірні кадри, коли GPU завантажений."
 }
