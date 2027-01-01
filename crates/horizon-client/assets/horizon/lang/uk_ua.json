@@ -1506,5 +1506,12 @@
   "Timed out (skipped)": "Перевищено час очікування (пропущено)",
   "Interrupted (skipped)": "Перервано (пропущено)",
   "Low Latency": "Низька затримка",
-  "Less input lag, but slightly less even frames when the GPU is busy.": "Менша затримка введення, але трохи менш рівномірні кадри, коли GPU завантажений."
+  "Reads the mouse later in each frame, for less input lag.": "Зчитувати дані миші пізніше в кожному кадрі, щоб зменшити затримку введення.",
+  "horizon.session_join.allow": "Так",
+  "horizon.session_join.deny": "Ні",
+  "horizon.session_join.message": "%s (%s) хоче підтвердити вебслужбі, що ви володієте своїм обліковим записом Minecraft. Мод не отримує ваш пароль або токен входу. Натиснувши «Так», ви дозволяєте це до завершення гри.",
+  "horizon.session_join.title": "Дозволити моду підтвердити ваш обліковий запис?",
+  "horizon.spawn.chunk_failed": "Не вдалося згенерувати чанк %s, %s, тому розмістити вас там неможливо. Причину зазначено в журналі.",
+  "horizon.shaders.compiling": "Компіляція шейдерів…",
+  "horizon.shaders.progress": "Компіляція шейдерів (%s/%s)…"
 }
